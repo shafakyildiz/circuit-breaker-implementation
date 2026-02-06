@@ -1,0 +1,16 @@
+{
+  "name": "circuit-breaker-express",
+  "version": "1.0.0",
+  "description": "Circuit breaker pattern example with Express.js",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["circuit-breaker", "express", "resilience"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
